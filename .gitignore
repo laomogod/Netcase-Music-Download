@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# 登录凭据与本地配置
+.env
+.env.*
+cookie.txt
+cookie.txt.*
+ncrust/
+*.pem
+*.key
+*.p12
+
+# 下载与导出产物
+运行清单/
+网易云歌曲/
+*.csv
+*.log
+.ncm-download-state.json
+.ncm-flac-state.json
+*.[lL][rR][cC]
+*.[fF][lL][aA][cC]
+*.[nN][cC][mM]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[wW][aA][vV]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[aA][pP][eE]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[wW][mM][aA]
+*.[wW][vV]
